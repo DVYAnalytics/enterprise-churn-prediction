@@ -97,18 +97,18 @@ def run_training_pipeline(data_path: str):
     print("=" * 50 + "\n")
 
     # 5. Serialize Artifacts
-    os.makedirs("../models", exist_ok=True)
+    os.makedirs("models", exist_ok=True)
     logging.info(f"Saving winning model ({best_model_name}) and pipelines to models/...")
 
-    joblib.dump(best_model, "../models/best_model.joblib")
-    joblib.dump(cleaner, "../models/cleaner.joblib")
-    joblib.dump(fe_pipeline, "../models/fe_pipeline.joblib")
+    joblib.dump(best_model, "models/best_model.joblib")
+    joblib.dump(cleaner, "models/cleaner.joblib")
+    joblib.dump(fe_pipeline, "models/fe_pipeline.joblib")
 
     logging.info("Pipeline execution completed successfully!")
 
 
 if __name__ == "__main__":
-    dataset_file = os.path.join("../data", "raw", "telco_churn.csv")
+    dataset_file = os.path.join("data", "raw", "telco_churn.csv")
     if os.path.exists(dataset_file):
         run_training_pipeline(dataset_file)
     else:
