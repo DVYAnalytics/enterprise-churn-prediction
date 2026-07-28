@@ -1,0 +1,20 @@
+# IDE & Environment
+.idea/
+.venv/
+__pycache__/
+*.pyc
+
+# Raw/Processed Data (Privacy & Storage Protection)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Serialized Model Artifacts
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
