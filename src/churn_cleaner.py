@@ -6,7 +6,6 @@ Ensures zero data leakage between train and test distributions.
 """
 
 import logging
-import numpy as np
 import pandas as pd
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
